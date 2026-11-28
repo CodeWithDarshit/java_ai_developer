@@ -7,6 +7,7 @@ public class problem1 {
       sum+=i;
 
     }
+
     int size = arr.length;
     double avg = sum/size;
 
@@ -14,9 +15,7 @@ public class problem1 {
   }
 
   static void main(){
-    int[] arr = {2,4,5,7};
+    int[] arr={2,5,6,7};
     System.out.println(getAvg(arr));
   }
-
-
 }
